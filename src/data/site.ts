@@ -6,15 +6,14 @@ export const site = {
     'Escritório de advocacia com atuação dedicada em dez áreas do Direito. Atendimento personalizado, estratégia sob medida e acompanhamento próximo em cada etapa do seu caso.',
   url: 'https://acradvogados.com.br',
 
-  // Placeholders — substituir pelos contatos reais
-  phone: '(00) 00000-0000',
-  whatsapp: '(00) 00000-0000',
-  whatsappUrl: 'https://wa.me/5500000000000',
+  phone: '(51) 98431-4898',
+  whatsapp: '(51) 98431-4898',
+  whatsappUrl: 'https://wa.me/5551984314898',
   email: 'contato@acradvogados.com.br',
-  address: 'Endereço do escritório, nº 000 — Bairro, Cidade/UF, CEP 00000-000',
-  addressShort: 'Cidade/UF',
-  hours: 'Segunda a Sexta, das 9h às 18h',
-  hoursShort: '9h às 18h',
+  address: 'Rua dos Andradas, 932, sala 1005 — Centro Histórico, Porto Alegre/RS',
+  addressShort: 'Porto Alegre/RS',
+  hours: 'Atendimento com hora marcada',
+  hoursShort: 'Com hora marcada',
 
   social: {
     instagram: '#',
@@ -158,7 +157,6 @@ export const team = [
   {
     name: 'Antonio Carlos Rosa',
     role: 'Advogado Fundador — OAB/UF 000.000',
-    photo: '/img/team-1.jpg',
     bio: 'Placeholder: formação, especialização e áreas de foco do advogado fundador.',
     areas: ['Direito de Família', 'Direito Civil e do Consumidor'],
     email: null,
@@ -167,7 +165,6 @@ export const team = [
   {
     name: 'Sócio(a) 2',
     role: 'Advogado(a) — OAB/UF 000.000',
-    photo: '/img/team-2.jpg',
     bio: 'Placeholder: formação, especialização e áreas de foco.',
     areas: ['Direito do Trabalho', 'Direito Previdenciário'],
     email: null,
@@ -176,7 +173,6 @@ export const team = [
   {
     name: 'Sócio(a) 3',
     role: 'Advogado(a) — OAB/UF 000.000',
-    photo: '/img/team-3.jpg',
     bio: 'Placeholder: formação, especialização e áreas de foco.',
     areas: ['Direito Empresarial', 'Direito Tributário'],
     email: null,
@@ -185,7 +181,6 @@ export const team = [
   {
     name: 'Sócio(a) 4',
     role: 'Advogado(a) — OAB/UF 000.000',
-    photo: '/img/team-4.jpg',
     bio: 'Placeholder: formação, especialização e áreas de foco.',
     areas: ['Direito Criminal', 'Direito Médico e da Saúde'],
     email: null,
