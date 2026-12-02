@@ -3,7 +3,7 @@ export const site = {
   fullName: 'Antonio Carlos Rosa Advocacia',
   tagline: 'Advocacia com excelência, ética e compromisso',
   description:
-    'Escritório de advocacia com atuação dedicada em dez áreas do Direito. Atendimento personalizado, estratégia sob medida e acompanhamento próximo em cada etapa do seu caso.',
+    'Escritório de advocacia com atuação dedicada em oito áreas do Direito. Atendimento personalizado, estratégia sob medida e acompanhamento próximo em cada etapa do seu caso.',
   url: 'https://acradvogados.com.br',
 
   phone: '(51) 98431-4898',
@@ -44,10 +44,8 @@ export const nav: NavItem[] = [
       { label: 'Direito do Trabalho', href: '/areas/trabalhista' },
       { label: 'Direito Criminal', href: '/areas/criminal' },
       { label: 'Direito Civil e do Consumidor', href: '/areas/civil-consumidor' },
-      { label: 'Direito Empresarial', href: '/areas/empresarial' },
       { label: 'Direito Imobiliário', href: '/areas/imobiliario' },
       { label: 'Direito Previdenciário', href: '/areas/previdenciario' },
-      { label: 'Direito Tributário', href: '/areas/tributario' },
       { label: 'Sucessões e Planejamento Patrimonial', href: '/areas/sucessoes' },
       { label: 'Direito Médico e da Saúde', href: '/areas/medico-saude' },
     ],
@@ -146,7 +144,7 @@ export const testimonials = [
   },
   {
     name: 'Cliente 6',
-    role: 'Direito Empresarial',
+    role: 'Sucessões e Planejamento Patrimonial',
     video: true,
     videoUrl: null,
     text: 'Depoimento em vídeo — placeholder.',
@@ -174,7 +172,7 @@ export const team = [
     name: 'Sócio(a) 3',
     role: 'Advogado(a) — OAB/UF 000.000',
     bio: 'Placeholder: formação, especialização e áreas de foco.',
-    areas: ['Direito Empresarial', 'Direito Tributário'],
+    areas: ['Direito Imobiliário', 'Sucessões e Planejamento Patrimonial'],
     email: null,
     linkedin: '#',
   },

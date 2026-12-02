@@ -7,16 +7,16 @@ import { practiceAreas } from '../../data/practice-areas';
 
 <Layout
   title="Áreas de Atuação"
-  description="Conheça as dez áreas de atuação do escritório: Família, Trabalhista, Criminal, Civil e Consumidor, Empresarial, Imobiliário, Previdenciário, Tributário, Sucessões e Médico/Saúde."
+  description="Conheça as oito áreas de atuação do escritório: Família, Trabalhista, Criminal, Civil e Consumidor, Imobiliário, Previdenciário, Sucessões e Médico/Saúde."
 >
   <PageHero
     title="Áreas de Atuação"
-    subtitle="Dez frentes de atuação com equipes especializadas. Escolha uma área para conhecer nossos serviços, diferenciais e próximos passos."
+    subtitle="Oito frentes de atuação com equipes especializadas. Escolha uma área para conhecer nossos serviços, diferenciais e próximos passos."
   />
 
   <section class="py-20">
     <div class="container-content">
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {practiceAreas.map((area) => <PracticeAreaCard area={area} />)}
       </div>
     </div>

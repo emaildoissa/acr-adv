@@ -128,35 +128,6 @@ export const practiceAreas: PracticeArea[] = [
     ],
   },
   {
-    slug: 'empresarial',
-    title: 'Direito Empresarial',
-    shortTitle: 'Empresarial',
-    icon: 'bi:building',
-    image: '/img/area-empresarial.jpg',
-    summary:
-      'Constituição de sociedades, contratos, societário, recuperação judicial e consultoria jurídica para empresas.',
-    intro: [
-      'Empresas seguras se constroem sobre contratos bem-feitos e estruturas societárias adequadas. Oferecemos consultoria jurídica de longo prazo para negócios de todos os portes, do pequeno empreendedor à sociedade em expansão, combinando prevenção de litígios com atuação firme quando eles surgem.',
-      'Atuamos também em impasses societários, fusões, aquisições e na recuperação de empresas em crise, com planejamento financeiro e jurídico integrado.',
-    ],
-    services: [
-      'Constituição de sociedades e alterações contratuais',
-      'Contratos comerciais e de fornecimento',
-      'Acordos de sócios e resolução de impasses societários',
-      'Recuperação judicial e extrajudicial',
-      'Compliance e proteção de dados (LGPD)',
-      'Propriedade intelectual e marcas',
-      'Consultoria jurídica mensal',
-      'Representação em disputas societárias',
-    ],
-    benefits: [
-      'Contratos sob medida, com cláusulas de proteção real',
-      'Rotina de compliance simples e aplicável',
-      'Resposta rápida às demandas do dia a dia',
-      'Estratégia de litígio integrada ao negócio',
-    ],
-  },
-  {
     slug: 'imobiliario',
     title: 'Direito Imobiliário',
     shortTitle: 'Imobiliário',
@@ -212,35 +183,6 @@ export const practiceAreas: PracticeArea[] = [
       'Prioridade às vias administrativas mais rápidas',
       'Atendimento humanizado, com assistência a idosos e PCD',
       'Acompanhamento até a efetiva receita do benefício',
-    ],
-  },
-  {
-    slug: 'tributario',
-    title: 'Direito Tributário',
-    shortTitle: 'Tributário',
-    icon: 'bi:receipt',
-    image: '/img/area-tributario.jpg',
-    summary:
-      'Consultoria tributária, defesa em execuções fiscais, recuperação de créditos e planejamento tributário lícito.',
-    intro: [
-      'Pagar o tributo devido é obrigação; pagar mais do que o devido é desperdício. Atuamos no planejamento tributário lícito, na defesa de contribuintes em processos administrativos e judiciais e na recuperação de créditos tributários, com análise técnica apurada de cada caso.',
-      'Para empresas, oferecemos revisão de regime tributário, defesa em autos de infração e acompanhamento de execuções fiscais, reduzindo riscos e custos.',
-    ],
-    services: [
-      'Planejamento tributário e revisão de regime',
-      'Defesa em autos de infração e embargos',
-      'Execução fiscal e embargos à execução',
-      'Recuperação de créditos tributários',
-      'IRPJ, CSLL, PIS, COFINS e ICMS',
-      'Imposto sobre a renda de pessoas físicas',
-      'Parcelamentos e transação tributária',
-      'Consultoria em operações societárias',
-    ],
-    benefits: [
-      'Redução efetiva da carga tributária dentro da lei',
-      'Defesa técnica em todos os níveis administrativos',
-      'Acompanhamento de prazos fiscais rigorosos',
-      'Relatórios periódicos de riscos e resultados',
     ],
   },
   {
